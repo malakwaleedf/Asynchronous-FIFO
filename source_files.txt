@@ -1,0 +1,6 @@
+synchronizer.v
+fifo_memory.v 
+fifo_write.v
+fifo_read.v
+asynch_fifo.v 
+tb/asynch_fifo_tb.v
